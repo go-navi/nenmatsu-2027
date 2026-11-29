@@ -835,6 +835,22 @@ var ITEMS = [
     contents:["お食事補助券 ¥5,000分","スクエアキルティングポーチ","マルチボウル","木製スプーン","オリジナルジッパーバッグ（3枚セット）"],
     note:"ネット特別予約は2026年11月25日（水）15:00〜12月24日（木）26:00。お一人様5個まで。支払いはネット決済のみ（モスカード・PayPay・d払い・クレジットカードなど、現金不可）。受け取りは2026年12月30日（水）〜2027年1月11日（月・祝）に、予約時に指定した店舗で。店頭での予約販売はなし（一部店舗では12月30日以降に店頭販売をする場合あり）。お食事補助券の有効期限は2027年3月31日まで。",
     url:"https://www.mos.jp/oc/haikyu2611/", urlLabel:"モスバーガー公式「ハイキュー!!×モスバーガー 2027冬福袋」" },
+  { id:"samansamos2", brand:"サマンサモスモス", name:"Samansa Mos2 2027福袋（6点セット）", price:14300, priceLabel:"¥14,300", worth:"6点セット",
+    cat:"fashion", catLabel:"ファッション・雑貨", area:"online", channel:"online", areaLabel:"CAN ONLINE SHOP限定", method:"先着予約", status:"active",
+    start:"2026-11-25", deadline:"2027-01-31", deadlineLabel:"予約受付中 11月25日（水）12:00〜（CAN ONLINE SHOP限定）／お届け 2027年1月1日〜順次",
+    color:"#8a7a5c", kanji:"服",
+    desc:"ナチュラルな雰囲気の服が人気のSamansa Mos2（サマンサモスモス）の2027年福袋。6点セットで¥14,300です。販売は公式通販のCAN ONLINE SHOP限定で、2026年11月25日12:00から予約を受け付けています。お届けは2027年1月1日から順次です。",
+    contents:["2027福袋 6点セット ¥14,300"],
+    note:"予約はCAN ONLINE SHOP（公式通販）のみで、店頭販売はありません。お届けは2027年1月1日〜順次。最新の在庫状況や条件は公式ページでご確認ください。",
+    url:"https://mainichikirei.jp/prtimes/article/20261124prt00m100000492a.html", urlLabel:"公式プレスリリース（PR TIMES）" },
+  { id:"fujiya", brand:"不二家", name:"不二家「PEKO HAPPY BAG in GINZA」", price:5500, priceLabel:"¥5,500", worth:null,
+    cat:"food", catLabel:"食品・グルメ", area:"online", channel:"both", areaLabel:"三越伊勢丹オンライン・銀座三越", method:"先着", status:"soon",
+    start:"2026-12-02", deadline:"2026-12-24", deadlineLabel:"12月2日（水）10:00〜12月24日（木）／三越伊勢丹オンライン・銀座三越限定",
+    color:"#e60012", kanji:"不",
+    desc:"不二家の福袋「PEKO HAPPY BAG in GINZA」。三越伊勢丹の12月販売開始分として、2026年12月2日（水）10:00から12月24日（木）まで、三越伊勢丹オンラインストアと銀座三越で販売されます。価格は¥5,500です。",
+    contents:["「PEKO HAPPY BAG in GINZA」¥5,500"],
+    note:"販売は三越伊勢丹オンラインストアと銀座三越限定です。なお、JR京都伊勢丹オンラインでは不二家福袋（¥3,850）が12月1日（火）10:00〜12月25日（金）に販売されます。",
+    url:"https://www.mistore.jp/shopping/feature/shops_f3/fukubukuro_list_sp", urlLabel:"三越伊勢丹オンラインストア 福袋特集（公式）" },
 ];
 
 var WATCH = [
@@ -896,6 +912,8 @@ var CD = {
   biccamera:{date:"2026-11-25", kind:"deadline"},
   final:{date:"2026-11-21", kind:"sale"},
   mosburger:{date:"2026-11-25", kind:"start"},
+  samansamos2:{date:"2026-11-25", kind:"start"},
+  fujiya:{date:"2026-12-02", kind:"start"},
 };
 var BRAND_SLUGS = {
   starbucks:"starbucks", yojiya:"yojiya", seijoishii:"seijo-ishii", komeda:"komeda",
@@ -904,7 +922,8 @@ var BRAND_SLUGS = {
   takashimaya:"takashimaya", kfc:"kfc", godiva:"godiva", mikihouse:"mikihouse",
   narumiya:"narumiya", adidas:"adidas", mistore:"mitsukoshi-isetan", daimaru:"daimaru-matsuzakaya",
   seibusogo:"seibu-sogo", iyec:"ito-yokado", gelatopique:"gelato-pique", biccamera:"biccamera",
-  samantha:"samantha", final:"final", mosburger:"mosburger", hobicolle:"hobicolle"
+  samantha:"samantha", final:"final", mosburger:"mosburger", hobicolle:"hobicolle",
+  samansamos2:"samansa-mos2", fujiya:"fujiya"
 };
 function cdOf(item){ return CD[item.id] || null; }
 function cdDays(item){ var c = cdOf(item); return c ? Math.round((dparse(c.date) - TODAY) / 86400000) : null; }
